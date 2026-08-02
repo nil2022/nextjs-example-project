@@ -1,4 +1,8 @@
 {
+  "name": "nextjs-example-project",
+  "version": "1.0.1",
+  "description": "This is the starter template for the Next.js App Router Course. It contains the starting code for the dashboard application.",
+  "main": "next.config.js",
   "private": true,
   "scripts": {
     "build": "next build",
@@ -34,6 +38,16 @@
     "prettier": "3.2.5"
   },
   "engines": {
-    "node": ">=18"
-  }
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nil2022/nextjs-example-project.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nil2022/nextjs-example-project/issues"
+  },
+  "homepage": "https://github.com/nil2022/nextjs-example-project#readme"
 }
